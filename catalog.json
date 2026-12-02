@@ -1573,7 +1573,7 @@
     },
     {
       "id": "ocr.tesseract-fast.osd",
-      "name": "osd",
+      "name": "Script and orientation detection",
       "category": "text-recognition-support",
       "language": "osd",
       "version": "tessdata-fast-2024.08.01-1",
