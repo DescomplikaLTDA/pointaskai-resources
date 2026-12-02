@@ -14,7 +14,8 @@ if (new Set(catalog.resources.map(item => item.language)).size !== catalog.resou
 let total = 0;
 for (const item of catalog.resources) {
   if (!/^ocr\.tesseract-fast\.[a-z0-9_]+$/.test(item.id) || !/^([a-z0-9_]+)$/.test(item.language) || item.id !== `ocr.tesseract-fast.${item.language}` || item.downloadUrl !== `https://github.com/DescomplikaLTDA/pointaskai-resources/releases/download/${release}/${item.language}.traineddata`) throw new Error(`Unsafe catalog entry: ${item.id}`);
-  if (!item.name || item.category !== 'text-recognition-language' || item.license !== 'Apache-2.0' || item.project !== 'https://github.com/tesseract-ocr/tessdata_fast' || item.sourceCommit !== sourceCommit || item.compatibility?.engine !== 'Tesseract.js' || item.compatibility.minimumMajor !== 7) throw new Error(`Unverified provenance or compatibility: ${item.id}`);
+  const category = item.language === 'osd' ? 'text-recognition-support' : 'text-recognition-language';
+  if (!item.name || item.category !== category || item.license !== 'Apache-2.0' || item.project !== 'https://github.com/tesseract-ocr/tessdata_fast' || item.sourceCommit !== sourceCommit || item.compatibility?.engine !== 'Tesseract.js' || item.compatibility.minimumMajor !== 7) throw new Error(`Unverified provenance or compatibility: ${item.id}`);
   const bytes = await readFile(resolve(root, `${item.language}.traineddata`));
   const hash = createHash('sha256').update(bytes).digest('hex');
   if (bytes.length !== item.sizeBytes || hash !== item.sha256) throw new Error(`Integrity mismatch: ${item.id}`);

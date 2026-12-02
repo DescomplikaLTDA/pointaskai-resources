@@ -26,7 +26,7 @@ for (const file of files) {
   const blob = createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${bytes.length}\0`), bytes])).digest('hex');
   if (bytes.length !== file.size || blob !== file.sha) throw new Error(`${code}: upstream size/Git blob mismatch`);
   await writeFile(resolve(out, file.path), bytes);
-  catalog.push({ id: `ocr.tesseract-fast.${code}`, name: languageName(code), category: 'text-recognition-language', language: code, version, sizeBytes: bytes.length, sha256: createHash('sha256').update(bytes).digest('hex'), license: 'Apache-2.0', project: `https://github.com/${source}`, sourceCommit: revision, downloadUrl: `https://github.com/DescomplikaLTDA/pointaskai-resources/releases/download/${version}/${file.path}`, compatibility: { engine: 'Tesseract.js', minimumMajor: 7, modelFamily: 'tessdata_fast 4.x LSTM' } });
+  catalog.push({ id: `ocr.tesseract-fast.${code}`, name: languageName(code), category: code === 'osd' ? 'text-recognition-support' : 'text-recognition-language', language: code, version, sizeBytes: bytes.length, sha256: createHash('sha256').update(bytes).digest('hex'), license: 'Apache-2.0', project: `https://github.com/${source}`, sourceCommit: revision, downloadUrl: `https://github.com/DescomplikaLTDA/pointaskai-resources/releases/download/${version}/${file.path}`, compatibility: { engine: 'Tesseract.js', minimumMajor: 7, modelFamily: 'tessdata_fast 4.x LSTM' } });
 }
 await writeFile(resolve(out, 'catalog.json'), `${JSON.stringify({ schemaVersion: 1, generatedAt: '2024-08-01', source: `https://github.com/${source}`, sourceCommit: revision, release: version, resources: catalog }, null, 2)}\n`);
 console.log(`Prepared ${catalog.length} models (${catalog.reduce((s,x)=>s+x.sizeBytes,0)} bytes) at ${out}`);

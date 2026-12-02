@@ -4,7 +4,7 @@ Public, versioned distribution of additional data files that may legally be redi
 
 ## OCR language data
 
-The `tessdata-fast-2024.08.01-1` GitHub Release contains individual `.traineddata` assets from the official `tesseract-ocr/tessdata_fast` project, pinned to commit `87416418657359cb625c412a48b6e1d6d41c29bd` (2024-08-01). The `frk` Git LFS pointer is excluded because it is not model data. Each shipped asset has a size and SHA-256 in [`catalog.json`](catalog.json). English and Portuguese are already bundled in PointAskAI; the release also includes those source models to keep the published source snapshot complete.
+The `tessdata-fast-2024.08.01-1` GitHub Release contains individual `.traineddata` assets from the official `tesseract-ocr/tessdata_fast` project, pinned to commit `87416418657359cb625c412a48b6e1d6d41c29bd` (2024-08-01). The `frk` Git LFS pointer is excluded because it is not model data. Each shipped asset has a size and SHA-256 in [`catalog.json`](catalog.json). The `osd` asset is classified as auxiliary script/orientation data, not a conventional language, and is not shown in the text-language selector. English and Portuguese are already bundled in PointAskAI; the release also includes those source models to keep the published source snapshot complete.
 
 Install one model at a time from the extension’s language manager. Downloads are never automatic. Installed data is stored locally and works offline. The extension does not fetch executable code or models from third-party hosts.
 

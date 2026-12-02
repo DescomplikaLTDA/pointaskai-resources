@@ -1574,7 +1574,7 @@
     {
       "id": "ocr.tesseract-fast.osd",
       "name": "osd",
-      "category": "text-recognition-language",
+      "category": "text-recognition-support",
       "language": "osd",
       "version": "tessdata-fast-2024.08.01-1",
       "sizeBytes": 10562727,
