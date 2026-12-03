@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "release": "bergamot-0.4.9-mozilla-2026.12.02-1",
+  "category": "offline-translation-model",
+  "license": "MPL-2.0",
+  "project": "https://github.com/mozilla/translations",
+  "sourceCollection": "https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/translations-models/records",
+  "engine": {
+    "name": "@browsermt/bergamot-translator",
+    "version": "0.4.9",
+    "license": "MPL-2.0",
+    "compatibility": "Bergamot binary model, lexicon, SentencePiece vocabulary"
+  },
+  "resources": [
+    {
+      "id": "translation.mozilla.en-pt.v2.1",
+      "name": "English to Portuguese",
+      "category": "offline-translation-model",
+      "language": "en-pt",
+      "version": "2.1",
+      "sizeBytes": 36348853,
+      "license": "MPL-2.0",
+      "project": "https://github.com/mozilla/translations",
+      "sourceVersion": "Firefox Translations Remote Settings model version 2.1",
+      "compatibility": { "engine": "@browsermt/bergamot-translator", "version": "0.4.9", "direction": "en→pt" },
+      "files": [
+        { "name": "en-pt-v2.1-model.bin", "role": "model", "sizeBytes": 31561787, "sha256": "07892fd2544ee79dcb643615d8f2debb9793fae16842e87c328e27a3dd26a770", "sourceRecord": "5b9051bf-e333-40f1-98e4-c4449fb1d6e4", "sourceAttachment": "main-workspace/translations-models/357d1004-e004-4f93-bbb5-b6b90641e9b4.bin", "downloadUrl": "https://github.com/DescomplikaLTDA/pointaskai-resources/releases/download/bergamot-0.4.9-mozilla-2026.12.02-1/en-pt-v2.1-model.bin" },
+        { "name": "en-pt-v2.1-lex.bin", "role": "lexicon", "sizeBytes": 3970340, "sha256": "ccb4c31c9e1899d77a200e71a86958e6ef6c8649627d0bbf3f873b57d9f236bd", "sourceRecord": "ce57bdc8-987e-485f-af97-906a61e4eeef", "sourceAttachment": "main-workspace/translations-models/c4192576-e76a-4edc-9346-1f90af10f6ae.bin", "downloadUrl": "https://github.com/DescomplikaLTDA/pointaskai-resources/releases/download/bergamot-0.4.9-mozilla-2026.12.02-1/en-pt-v2.1-lex.bin" },
+        { "name": "en-pt-v2.1-vocab.spm", "role": "vocabulary", "sizeBytes": 816726, "sha256": "d9f46182823d5bbc84201252b2dfcac28f63e561f0ec827ed858f241864c9def", "sourceRecord": "931bee90-b65f-464a-91a5-c6d9bd122c1b", "sourceAttachment": "main-workspace/translations-models/e5688e52-a5c1-458b-9dbb-459fdcec0b7d.spm", "downloadUrl": "https://github.com/DescomplikaLTDA/pointaskai-resources/releases/download/bergamot-0.4.9-mozilla-2026.12.02-1/en-pt-v2.1-vocab.spm" }
+      ]
+    },
+    {
+      "id": "translation.mozilla.pt-en.v2.0",
+      "name": "Portuguese to English",
+      "category": "offline-translation-model",
+      "language": "pt-en",
+      "version": "2.0",
+      "sizeBytes": 37013005,
+      "license": "MPL-2.0",
+      "project": "https://github.com/mozilla/translations",
+      "sourceVersion": "Firefox Translations Remote Settings model version 2.0",
+      "compatibility": { "engine": "@browsermt/bergamot-translator", "version": "0.4.9", "direction": "pt→en" },
+      "files": [
+        { "name": "pt-en-v2.0-model.bin", "role": "model", "sizeBytes": 31561787, "sha256": "7b854f1ec5a485dd33efd7c1bc01dd7d5a57f566957c5e47722af333f0ce9157", "sourceRecord": "d6e8c5c1-0153-4504-95e5-b2d2243a5899", "sourceAttachment": "main-workspace/translations-models/6a2cb71f-cf08-431a-a4a2-22e450750408.bin", "downloadUrl": "https://github.com/DescomplikaLTDA/pointaskai-resources/releases/download/bergamot-0.4.9-mozilla-2026.12.02-1/pt-en-v2.0-model.bin" },
+        { "name": "pt-en-v2.0-lex.bin", "role": "lexicon", "sizeBytes": 4634492, "sha256": "2685d8b6530be92a4db4cc61f15a097eb114552be15cb6c1699e9d2d99d24470", "sourceRecord": "470fbe6f-962f-48d8-b4e0-88e8314b2748", "sourceAttachment": "main-workspace/translations-models/3a6531f9-2ab9-4164-852e-29d5242ceeaa.bin", "downloadUrl": "https://github.com/DescomplikaLTDA/pointaskai-resources/releases/download/bergamot-0.4.9-mozilla-2026.12.02-1/pt-en-v2.0-lex.bin" },
+        { "name": "pt-en-v2.0-vocab.spm", "role": "vocabulary", "sizeBytes": 816726, "sha256": "d9f46182823d5bbc84201252b2dfcac28f63e561f0ec827ed858f241864c9def", "sourceRecord": "460d70dd-8dd8-456f-b208-032d1ec7abf7", "sourceAttachment": "main-workspace/translations-models/9f79e7dc-18ca-4ee7-ad79-2935e46b7d9a.spm", "downloadUrl": "https://github.com/DescomplikaLTDA/pointaskai-resources/releases/download/bergamot-0.4.9-mozilla-2026.12.02-1/pt-en-v2.0-vocab.spm" }
+      ]
+    }
+  ]
+}

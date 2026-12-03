@@ -21,4 +21,13 @@ The source project is licensed under Apache-2.0; see [`LICENSES/Apache-2.0.txt`]
 - Run `node scripts/prepare.mjs <output-directory>` to fetch the pinned source files and generate a SHA-256 catalog.
 - Run `node scripts/validate.mjs <package-directory>` to validate every cataloged file’s size and hash.
 
+## Offline translation data
+
+The `bergamot-0.4.9-mozilla-2026.12.02-1` release contains only the six binary data files listed in [`translationCatalog.json`](translationCatalog.json). It provides the individually validated English→Portuguese and Portuguese→English Mozilla Translations model pairs. The optional model data totals 73,361,858 bytes; install one direction at a time in the extension. Download requires user confirmation. Model data is not executable code, and the PointAskAI client downloads only from this repository's versioned Releases.
+
+Source: [mozilla/translations](https://github.com/mozilla/translations), MPL-2.0. The Mozilla Firefox Translations Remote Settings collection record IDs, attachment paths, model versions, sizes, hashes, compatibility, and release URLs are recorded in `translationCatalog.json`; model files preserve their upstream bytes. The bundled Bergamot runtime is separately versioned and licensed, and is not downloaded by the client. See [`LICENSES/MPL-2.0.txt`](LICENSES/MPL-2.0.txt) and [`PROVENANCE.md`](PROVENANCE.md).
+
+- Run `node scripts/prepare-translations.mjs <output-directory>` to fetch fixed upstream source attachments and verify them before preparation.
+- Run `node scripts/validate-translations.mjs <package-directory>` to validate the prepared files against the fixed catalog.
+
 The maintainer should retain an independent backup of the original source assets and generated catalog. Release immutability is enabled by GitHub’s repository/org policy when available; consumers additionally verify hashes from the app-bundled catalog.
